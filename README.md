@@ -1,3 +1,5 @@
+https://medical-chatbot-henna-tau.vercel.app/
+
 # Medical Assistant Chatbot (React + Vite + Tailwind)
 
 A simple intent-based medical information chatbot UI built with React, Vite, Tailwind CSS, and lucide-react icons. This provides general, non-diagnostic health information only.
